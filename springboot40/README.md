@@ -1,6 +1,6 @@
 # springboot40
 
-Five distinct, runnable samples of the headline Spring Boot **4.0** features, built on Spring Boot 4.0.7 / Spring Framework 7. Each sample is a small piece of production code plus a test that actually exercises it.
+Five distinct, runnable samples of the headline Spring Boot **4.0** features, built on Spring Boot 4.0.11 / Spring Framework 7. Each sample is a small piece of production code plus a test that actually exercises it.
 
 Requires **Java 25** (see `java.version` in `pom.xml`).
 
