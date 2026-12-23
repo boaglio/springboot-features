@@ -6,8 +6,8 @@ Guidance for coding agents working in this repository.
 
 Two **independent** Maven projects, no shared parent POM, no shared code:
 
-- `springboot40/` — Spring Boot 4.0.7 / Spring Framework 7 feature samples
-- `springboot41/` — Spring Boot 4.1.0 / Spring Framework 7 feature samples
+- `springboot40/` — Spring Boot 4.0.11 / Spring Framework 7 feature samples
+- `springboot41/` — Spring Boot 4.1.4 / Spring Framework 7 feature samples
 
 Each is self-contained: its own `pom.xml`, `Dockerfile`, `docker-compose.yml` (+ `docker-compose.full.yml`), and `README.md`. Always `cd` into the specific project directory before running Maven — there is no root-level build.
 
